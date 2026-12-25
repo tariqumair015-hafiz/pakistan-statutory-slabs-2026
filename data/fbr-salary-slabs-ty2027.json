@@ -1,0 +1,21 @@
+{
+  "title": "Pakistan FBR Salaried Income Tax Slabs — Tax Year 2027 (FY 2026-27)",
+  "taxYear": 2027,
+  "fiscalYear": "2026-27",
+  "effectiveFrom": "2026-07-01",
+  "currency": "PKR",
+  "applicableTo": "Salaried individuals only (non-salaried and business slabs differ)",
+  "surchargeForSalaried": 0,
+  "sourceUrl": "https://fbr.gov.pk",
+  "interactiveCalculator": "https://pakdigitalz.com/salary-tax-calculator",
+  "slabs": [
+    { "min": 0, "max": 600000, "fixedTaxPKR": 0, "rate": 0.00 },
+    { "min": 600000, "max": 1200000, "fixedTaxPKR": 0, "rate": 0.01 },
+    { "min": 1200000, "max": 2200000, "fixedTaxPKR": 6000, "rate": 0.11 },
+    { "min": 2200000, "max": 3200000, "fixedTaxPKR": 116000, "rate": 0.20 },
+    { "min": 3200000, "max": 4100000, "fixedTaxPKR": 316000, "rate": 0.25 },
+    { "min": 4100000, "max": 5600000, "fixedTaxPKR": 541000, "rate": 0.29 },
+    { "min": 5600000, "max": 7000000, "fixedTaxPKR": 976000, "rate": 0.32 },
+    { "min": 7000000, "max": null, "fixedTaxPKR": 1424000, "rate": 0.35 }
+  ]
+}

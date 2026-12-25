@@ -1,0 +1,45 @@
+{
+  "title": "Pakistan NEPRA Domestic Tariff A-1 Electricity Slabs (2026)",
+  "statutoryReference": "NEPRA S.R.O. 279(I)/2026 (effective Feb 12, 2026) & Uniform QTA S.R.O. 1501(I)/2026",
+  "currency": "PKR",
+  "unit": "kWh",
+  "lastReviewed": "2026-12-03",
+  "sourceUrl": "https://nepra.org.pk",
+  "interactiveCalculators": {
+    "allDiscos": "https://pakdigitalz.com/electricity-bill-calculator",
+    "lesco": "https://pakdigitalz.com/lesco-bill-calculator",
+    "iesco": "https://pakdigitalz.com/iesco-bill-calculator",
+    "mepco": "https://pakdigitalz.com/mepco-bill-calculator",
+    "gepco": "https://pakdigitalz.com/gepco-bill-calculator",
+    "fesco": "https://pakdigitalz.com/fesco-bill-calculator",
+    "kElectric": "https://pakdigitalz.com/k-electric-bill-calculator"
+  },
+  "lifelineSlabs": [
+    { "from": 1, "to": 50, "ratePKR": 3.95, "fixedChargePerKwPKR": 0 },
+    { "from": 51, "to": 100, "ratePKR": 7.74, "fixedChargePerKwPKR": 0 }
+  ],
+  "protectedSlabs": [
+    { "from": 1, "to": 100, "ratePKR": 10.54, "fixedChargePerKwPKR": 200 },
+    { "from": 101, "to": 200, "ratePKR": 13.01, "fixedChargePerKwPKR": 300 }
+  ],
+  "unprotectedSlabs": [
+    { "from": 1, "to": 100, "ratePKR": 22.44, "fixedChargePerKwPKR": 275 },
+    { "from": 101, "to": 200, "ratePKR": 28.91, "fixedChargePerKwPKR": 300 },
+    { "from": 201, "to": 300, "ratePKR": 33.10, "fixedChargePerKwPKR": 350 },
+    { "from": 301, "to": 400, "ratePKR": 36.46, "fixedChargePerKwPKR": 400 },
+    { "from": 401, "to": 500, "ratePKR": 38.95, "fixedChargePerKwPKR": 500 },
+    { "from": 501, "to": 600, "ratePKR": 40.22, "fixedChargePerKwPKR": 675 },
+    { "from": 601, "to": 700, "ratePKR": 41.85, "fixedChargePerKwPKR": 675 },
+    { "from": 701, "to": null, "ratePKR": 47.20, "fixedChargePerKwPKR": 675 }
+  ],
+  "surchargesAndTaxes": {
+    "fcSurchargeProtectedPKR": 0.43,
+    "fcSurchargeUnprotectedPKR": 3.23,
+    "defaultQtaPerUnitPKR": 0.5194,
+    "defaultFcaPerUnitPKR": 2.3673,
+    "electricityDutyPercent": 1.5,
+    "gstPercent": 18,
+    "section235NonFilerThresholdPKR": 25000,
+    "section235NonFilerRate": 0.075
+  }
+}

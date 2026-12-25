@@ -1,0 +1,45 @@
+{
+  "title": "Pakistan OGRA Domestic Gas Slabs — SNGPL & SSGC (2026)",
+  "currency": "PKR",
+  "volumeUnit": "Hm3",
+  "energyUnit": "MMBTU",
+  "conversion": {
+    "cubicFeetPerHm3": 3531.4667,
+    "defaultGcv": 990,
+    "formula": "(hm3 * 3531.4667 * gcv) / 1000000"
+  },
+  "chargesAndTaxes": {
+    "meterRentPKR": 40,
+    "gstRate": 0.18,
+    "protectedThresholdHm3": 0.90,
+    "protectedFixedPKR": 600,
+    "nonProtectedFixedUpTo1_5Hm3PKR": 1500,
+    "nonProtectedFixedAbove1_5Hm3PKR": 3000
+  },
+  "lastReviewed": "2026-12-04",
+  "sources": [
+    "https://www.ogra.org.pk/",
+    "https://www.sngpl.com.pk/",
+    "https://www.ssgc.com.pk/"
+  ],
+  "interactiveCalculators": {
+    "sngpl": "https://pakdigitalz.com/sngpl-bill-calculator",
+    "ssgc": "https://pakdigitalz.com/ssgc-bill-calculator"
+  },
+  "protectedSlabs": [
+    { "fromHm3": 0, "toHm3": 0.25, "ratePerMmbtuPKR": 200, "label": "Up to 0.25 Hm³" },
+    { "fromHm3": 0.25, "toHm3": 0.50, "ratePerMmbtuPKR": 250, "label": "0.26 – 0.50 Hm³" },
+    { "fromHm3": 0.50, "toHm3": 0.60, "ratePerMmbtuPKR": 300, "label": "0.51 – 0.60 Hm³" },
+    { "fromHm3": 0.60, "toHm3": 0.90, "ratePerMmbtuPKR": 350, "label": "0.61 – 0.90 Hm³" }
+  ],
+  "nonProtectedSlabs": [
+    { "fromHm3": 0, "toHm3": 0.25, "ratePerMmbtuPKR": 500, "label": "Up to 0.25 Hm³" },
+    { "fromHm3": 0.25, "toHm3": 0.60, "ratePerMmbtuPKR": 850, "label": "0.26 – 0.60 Hm³" },
+    { "fromHm3": 0.60, "toHm3": 1.00, "ratePerMmbtuPKR": 1250, "label": "0.61 – 1.00 Hm³" },
+    { "fromHm3": 1.00, "toHm3": 1.50, "ratePerMmbtuPKR": 1450, "label": "1.01 – 1.50 Hm³" },
+    { "fromHm3": 1.50, "toHm3": 2.00, "ratePerMmbtuPKR": 1900, "label": "1.51 – 2.00 Hm³" },
+    { "fromHm3": 2.00, "toHm3": 3.00, "ratePerMmbtuPKR": 3300, "label": "2.01 – 3.00 Hm³" },
+    { "fromHm3": 3.00, "toHm3": 4.00, "ratePerMmbtuPKR": 3800, "label": "3.01 – 4.00 Hm³" },
+    { "fromHm3": 4.00, "toHm3": null, "ratePerMmbtuPKR": 4200, "label": "Above 4.00 Hm³" }
+  ]
+}
